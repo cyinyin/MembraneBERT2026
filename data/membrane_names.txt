@@ -1,0 +1,473 @@
+(15%)
+(HDA)
+(HSM:IL)-PPO
+(HSM:IL)-PPO/UPM composite
+(PAIePAAm)-PES dual layer hollow ﬁber
+(PEI/PSS(Cu)1/2)5 LBL
+0.01wt.% GO-SiO2/TFN
+0.25wt.%ZnO@g-C3N4
+0.3% TFN
+0.3(w/v%) TFN
+1wt% Teﬂon AF2400
+250nm-thick WS2/PA
+4-inch PA-TFC-HF
+44-GO-0.5BA-T
+5% (M2) composite
+5%ZSM-5-PDMS/Nylon
+5wt.% H-ZSM-5 (PVA-5)
+600nm-WS2
+8-NH2-POSS/PSA nanocomposite
+88-GO-0.5BA-T
+AH-rGO
+AH-rGO-800
+AN-MA
+ATP/GO
+ATP/GO hybrid
+Ag-Nps
+Ag-Pulp/CNF composite
+Ag/EGCG modified PVDF
+Ag/EGCG-PVDF
+Al-MOF
+Al-MOF laminar
+Al2O3 hollow fiber
+Al2O3 hollow ﬁber
+B-ZSM-5
+B-ZSM-5 zeolite
+BPEI-CQD/PPy/PSS
+BPEI-CQD/PPy/PSS composite
+BaAlg-PET
+C12H-RGO
+C18-CQDs
+C8H17-MCM-48
+CA
+CA nanocomposite
+CA nanofiltration
+CA-0.5 nanocomposite
+CA-based composite
+CA-g-PAN
+CA/LCNFs composite
+CAMC
+CCMM
+CD-grafted PAI
+CG1
+CHA-type zeolite
+CMCS/PVA
+CNT-PAA composite
+CNT-based
+CNTs-PAA/MIL101(Fe)@Pt composite
+CNTs/TiO2 composite
+COF-LZU1
+COF-LZU1/PDMS
+COF-SNW-1/sodium alginate (SA)
+COF-TpPa/GO
+CR‐PBz‐FbM
+CS
+CS-surfactant complex
+CS/GG/PAN composite
+CS/PES composite
+CS/TGDMP nanocomposite
+CS–MWNT nanocomposite
+CaAlg-PET
+CaClMe
+CaLS/SA
+Ceramic-supported poly alcohol)–chitosan composite
+Chitosan
+DK
+Desal-5 DK nanoﬁltration (NF)
+ENMs-supported PA-TFC
+EVOH
+EVOH ultrafiltration
+F-VP/PVDF
+F-VP/PVDF-1 wt%
+F-ZIF-8
+F-ZIF-8 composite
+F6PVGLU2
+FE-PVDF
+Fe3O4/o-MWCNTs/PVC
+Fe3O4/o-MWCNTs/PVC composite
+G-PVDF/TiO2 nanocomposite
+GMF
+GO
+GO composite
+GO-G0/PTFE
+GO-PES
+GO-based
+GO/CNTs composite
+GO/HNTs composite
+GO/MWCNTs
+GO/NH2-Fe3O4
+GO/NH2-Fe3O4 nanoﬁltration
+GO/NH2-Fe3O4-8
+GO/PA-NF
+GO/PAN composite
+GO/PPy
+GO/attapulgite composite
+GTMAC/CS
+Ge-ZSM-5
+Glycidyltrimethylammonium chloride (GTMAC) grafted chitosan (CS)
+H-PAN/PEI/PSS composite NF multilayer
+H-PVDF
+H-PVDF@ZnO/Ag
+H-ZSM-5 incorporated alcohol) (PVA)
+HOF-TFN-1
+HOF-TFN-2
+HP-COF-TpPa
+HP-COF-TpPa/GO
+HPμS support
+Hollow ﬁber supported T-type zeolite
+ICA_d_UiO-66-NH2@PA
+ICA_d_UiO-66-NH2@PA TFN
+IIM
+K+-crosslinked rGO
+LG
+LG60
+LG800
+LGO
+LVIMs
+M-4
+M8/PA
+MAF-6-7@MMM
+MCMs
+MFI-type zeolite
+MIL-160
+MMM
+MMMs
+MOF/chitosan NF
+MP1.5
+MPGOAg series
+MPGOAg-0%
+MPGOAg-50%
+MPGOAg-75%
+MS@Co-ZIF-L
+MWCNT based SBR composite
+MXe-ne@PSS composite
+MXene@CaLS/SA
+M−15
+M−30
+N4444Cl/IM endows
+NF
+NF membrane (NF*)
+NF005
+NF270
+NF3
+NF90
+NFM2
+NaA zeolite
+NaAlg
+Nano SiO2/RTV hybrid
+Nano-PFC-1
+NanoSiO2/RTV hybrid
+Nanocomposite
+Ni2(L-asp)2bipy
+Nitrile butadiene rubber latex/graphene oxide (NBR/GO)
+OSN
+P20@hPEA7
+PA
+PA TFN
+PA-120
+PA-60
+PA-60-lab
+PA-SSL
+PA/CS
+PA/CS com-posite
+PA/CS composite
+PA/GE20/PAN
+PA/GE20/PAN TFNC
+PA/HAP/PSf
+PA/HAP/PSf composite
+PA6-rGO nanoﬁber
+PA@DCA
+PAA-SPB/GO
+PAEO
+PAI/β-CD
+PAMAM/PIP/SiO2
+PAN
+PAN-HPE-TPC NF
+PAN-TiO2
+PAN/s-kaolin composite
+PANI/HPAN
+PANI/HPAN composite
+PAR-BINOL
+PAR-TTSBI
+PASS hybrid ultrafiltration
+PBOI
+PC
+PC-g-HEMA
+PDADMAC-Al2O3/22wt% PFO-coated stark
+PDADMAC-Al2O3/44wt% PFO
+PDADMAC-Al2O3/44wt% PFO-coated stark
+PDEAEAM-g-PVDF
+PDMS
+PDMS (Polydimethylsiloxane) composite
+PDMS composite
+PDMS-PMHS/PEI composite
+PDMS-based
+PDMS/PE/Brass support composite
+PDMS/PSf
+PDMS/PSf composite
+PDMS/PVDF
+PDMS/PVDF-Fe
+PDMS/PVDF-Fe(II) complex
+PDMS/ceramic composite
+PEA-TMC
+PEBA 2533
+PEBA/PVDF
+PEBA–graphene
+PEC/NaA composite
+PECs
+PEI/GO
+PEI/PG
+PES
+PES control
+PES hollow fiber
+PES-0.3
+PES/CA microporous
+PES/MF-g-PEG6000 (0.36wt%)
+PES/PEI-7W NF
+PES/SPES
+PES/SPES/TA
+PES/SPES/TA-Fe3+
+PESCM
+PESCM-9.8
+PGMA/threonine modified
+PIM-1
+PIP-based NF
+PIP/TMC
+PK/PVA1500
+PLLA nanoporous ﬁber
+PML
+PPES hollow ﬁbers
+PPM3
+PPO
+PPS-0.1GO@2.5PB
+PPy
+PR/F127 composite
+PRF
+PRF0
+PRF1
+PRGO/HNTs-PSS hybrid
+PS ﬁbrous
+PS-g-CNTs hybrid
+PS/PAN
+PSA
+PSA composite
+PSF
+PSf
+PSf-b-PEG
+PSf-g-BN15C5 composite
+PSf-g-BN15C5/NWF composite
+PTMSP-silica nanohybrid
+PU/GE nanofiber
+PU/GE4-0 nanofiber
+PVA
+PVA-1
+PVA-5
+PVA-b-NaY
+PVA/PAN
+PVC/lignin ultrafiltration
+PVDF
+PVDF-NCMs
+PVDF-SiO2 nanofibers
+PVDF-based NCMs (PVDF-NCMs)
+PVDF-co-PDMS-AS
+PVDF-g-ZIF-8
+PVDF/Al2O3/PAM
+PVDF/BNNSs
+PVDF/CaCO3 hybrid
+PVDF/PU blend
+PVDF/ZnO micronanofibrous
+PVDF/ZrO2-g-PACMO
+PVDF/ZrO2-g-PACMO hybrid
+PVDF/e-caprolactam
+PVDF@ZnO/Ag
+PVDF@ZnO/Ag(H-PVDF@ZnO/Ag)
+PVGLU2
+PVI/PSF composite NF
+Pebax 2533
+Poly (ether–block–amide) 2533)
+Poly )-bentonite
+Polyamide nanocomposite nanofiltration
+Polyaniline
+Polybenzoxazine
+Polyestet-L-PAA0.03
+Polyether block amides (PEBA) composite
+Polyimide copolymer
+R-ZIF-8
+RMM
+RMMs
+RO membrane (BW30XFR)
+RTP-treated
+S-rGO
+SA
+SA-PFSA hybrid
+SA/PEI-PDA/PAN
+SP4
+SPECMs
+SWRO
+Sepro NF6
+SiC hollow ﬁber
+SiO2-decorated polyvinylidene fluoride (PVDF)
+Sn-ZSM-5
+T-NIPS HFM (0/0)
+T-NIPS HFMs
+T-type zeolite
+TBR PU/GE nanofiber
+TBR PU/GE nanoﬁber
+TFC
+TFC FO
+TFC NF
+TFC hollow fiber
+TFC hollow fiber FO
+TFC-NF
+TFCM
+TFN
+TFN-0.1
+TFN-CCQD
+TFN-NF
+TFN-SCQD
+TFN-based HOF
+TFN/PEI
+TFNC
+TPAN@TiO2
+TPU/0.1THB/U6N-1.5
+TTN-ZIF-TTN@PVDF
+Teﬂon AF2400
+Teﬂon AF2400/Ultem composite hollow ﬁber (HF)
+Thin-film composite (TFC) nanofiltration (NF)
+Ti3C2Tx MXene
+Ti3C2Tx Mxene
+TiO2 incorporated
+TiO2 incorporated PPy
+TiO2-COOH/CaAlg
+TiO2-COOH/CaAlg hydrogel
+TiO2/PPy
+TrGO
+US100P
+UV-cross-linked chitosan/PVP
+UiO-66 thin film
+UiO-66-NH2-em-bedded TFN NF
+UiO-66@PA
+UiO66TF-50%
+UiO66TFs
+WS2/PA
+Z-PAEO
+ZIF-90/PVA hybrid
+ZIF-L/PDMS-30
+ZNGTFNM2
+ZSM-5 filled PDMS/Nylon
+ZSM-5/pol-ydimethylsiloxane (PDMS)
+ZrO2/TiO2
+[C8MIM] [NTf2]
+aPP/PVDF
+acid-catalyzed
+acid-catalyzed silica
+acid−Al3+-based superhydrophobic
+alcohol) (PVA)
+alginate
+anodized Ti foam (ATiF)
+as-prepared hybrid
+asymmetric nanofibrous
+b-CD/TMC
+b-oriented silcialite-1
+b-oriented zeolite MFI
+base-catalyzed
+blocked diisocyanate crosslinked chitosan
+boehmite nanocomposite
+bombyx mori silk produced nanoporous
+c-CNT@GO composite
+cMWNTs-incorporated hollow fiber
+cellulose acetate
+cellulose acetate (CA) microfiltra-tion
+ceramic-supported composite
+chabazite zeolite
+chemical cross-linking rGO
+chitosan
+chitosan (CS)
+chitosan polymer
+chitosan-boehmite nanocomposite
+chitosan/PTFE composite
+composite (TFC) hollow fiber forward osmosis (FO)
+composite NF
+copolymer
+crosslinked CS/PAN composite
+crosslinked chitosan
+dual-layer composite
+fabricated aromatic polyimide
+fabricated blended
+g-C3N4 nanosheets
+g-C3N4-PAA0.1 hybrid
+graphene oxide nanofiltration
+graphene-nanomesh hybrid
+hPEA@PVDF
+hybrid
+hydrophilic nanocomposite
+hydrophilically modiﬁed-polyacrylonitrile (HM-PAN) ultraﬁltration
+hydrophobic polymeric
+loess coated PVDF
+mesoporous ChitinNF
+mesostructured phenolic resin (PR)/F127 desalting
+mixed matrix membranes (MMMs)
+nano silica/PVA composite
+nanocomposite
+nanofiltration (NF)
+nanoﬁltration (NF) hollow ﬁber
+non-porous ﬁber
+nylon 6
+organic-inorganic hybrid
+organic–inorganic hybrid composite nanoﬁltration
+pDA–glu-cose/UiO-66-NH2
+pDA–glucose/UiO-66-NH2
+piperazine-polyamide NF
+ployvinylidene fluoride (PVDF) and microcrystalline cellulose (MCC) composite
+poly (sulfone)
+poly ﬂuoride)
+poly ﬂuoride-co-hexaﬂuoropropene)
+poly(BA-hda)
+polyacrylonitrile (PAN) ultrafiltration
+polyamide
+polyamide-based NF
+polyamide/TiO2 composite nanofiltration (NF)
+polydimethylsiloxane (PDMS)
+polyelectrolyte complex (PEC)
+polyelectrolyte/polyamide composite
+polyesteramide
+polyether block amide 2533 (PEBA)
+polyethersulfone (PES)
+polyimide (PI) NF
+polymer/porous boron nitride nanosheets (BNNSs)
+polyoxadiazole-cohydrazide (PTAODH) thin film
+polysulfone (PSF) ultraﬁltration
+polysulfone (PSf) ultrafiltration
+polysulfone ultraﬁltration support
+polyvinyl chloride (PVC) hybrid nanofiber
+polyvinyl chloride hybrid nanofiber hydrophobic
+polyvinylidene ﬂuoride (PVDF) hollow ﬁbers
+prepared GO
+pristine
+pristine PVDF
+pure GO
+pure rGO
+pyrrolidone) (PVP) blend
+quaternized chitosan NF
+rGO
+rGO-SDDS-rGO
+rGO–K+
+reverse osmosis polyamide (PA)
+s-kaolin particles modified PAN composite
+sPPSU/PPSU dual-layer hollow ﬁbers
+sPPSU/PPSU-based dual-layer hollow ﬁber
+sPSf/PSf nanofilm
+sandwiched silicalite-1
+semi-aromatic polyamide/mesoporous silica sphere (MSS) nanocomposite
+silicalite-1
+stark
+state-of-the-art nanofiltration
+synthesized polyethersulfone (PES)
+thin-film composite (TFC)
+thin-film nanocomposite membranes (TFNMs)
+ultrafiltration (UF) tubular ceramic
+ultrathin GO-based
+vinyl-MMMs
+wt%
+{[Cu(BTC–H2)2(H2O)2].3H2O} nanobelts
+β-CD/TMC-MWCNTs

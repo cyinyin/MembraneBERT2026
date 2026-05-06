@@ -1,0 +1,200 @@
+1,2-bis(triethoxysilyl)
+2,20-benzidinedisulfonic acid (BDSA)
+2-(dimethylamino) ethyl acrylate (DMAEA)
+3,3,4,4,5,5,6,6,7,7,8,8,8-tridecaﬂuorooctyl acrylate (TFOA)
+AN
+BA
+BDSA/PIP
+BPEI-CQDs
+C18-CQDs dots)
+CA
+CA/ZnO
+CHNs
+CMCNa
+COF-TpPa
+CQDs
+CaClMe
+CaLS
+CuBTC nanoparticles
+DBTDL
+DMAEA
+DMF
+DegOH
+EGME
+F127 template
+GA
+GE
+GO
+GO laminates
+GO sheets
+H-PDMS
+HA
+HNTs
+HNTs-PSS
+Kevlar fabric
+Kevlar fabrics
+LSCF
+MCM-41-ZIF-8
+MIL101(Fe)@PtNPs
+MWCNT
+MWCNTs-PAMAM
+MXene
+NCQD
+NH3–C3H6–Si(OC2H5)3
+NMP/THF
+NVP
+NWF
+NaAlg-6
+PA
+PA/Nano-PFC-1
+PAB-A
+PAN
+PAN nanofibrous
+PDA@CNTs
+PDEAEAM
+PDMAEA
+PDMS
+PEBA
+PEI
+PES
+PFC-1
+PFSA
+PIP
+PMDS-based
+PPy/PSS
+PR oligomer
+PR oligomers
+PR/F127
+PRGO
+PSF-60
+PSf-g-BN15C5
+PTFOA
+PVA
+PVA/CS
+PVDF
+PVDF ﬂuoride)
+PVDF-D
+PVI
+Para-aminobenzoate alumoxane
+Pluronic F127 triblock copolymer
+Poly (sodium-p-styrenesulfonate)
+Poly (sodium-p-styrenesulfonate) (PSS)
+Polyethyleneimine
+Porous reduced graphene oxide (PRGO)
+Pyrogallol
+SA
+SA-PFSA
+SCQD
+SNW-1
+Silicalite-1 grafted with vinyl
+TEOS
+TFOA
+THF
+TMC
+TMSC
+Tetraethyl
+TiO2 nanoparticles
+TiO2-sol-modified
+Torlon poly (amide-imide) (PAI)
+Triethoxyvinylsilane
+VTES
+VTOS
+ZIF-8
+ZIF-90
+ZNGs
+Zr-MOFs
+acid)
+amorphous polypropylene (aPP)
+aniline
+aromatic polymer-polyimide
+benzene-1,3,5 tricar-boxylate/PVA
+benzothiophene
+bisphenol-A
+boeh-mite–epoxide
+boehmite–epoxide
+catechol (CCh)
+chitosan
+cyclohexane-1,3,5-tricarbonyl chloride/MSS organic
+deep eutectic solvents (DESs)
+dimethyl sulfoxide
+dopamine
+electrospun poly fluoride) (PVDF)
+ethane (BTEE)
+formaldehyde
+four-channel α-Al2O3 hollow ﬁbers
+gelatin (Ge)
+glutaraldehyde (GA)
+graphene
+graphene oxide
+hexa-methylenediamine (hda)
+hydroxy ethyl methacrylate
+hyperbranched polyester (HPE)
+iron oxide nanoparticles )
+jungle-like Co3O4 nanoneedles mesh
+lignin
+lignocellulose nanofibrils (LCNFs)
+m-phenyl-enediamine aqueous
+molybdenum disulphide (MoS2)
+monolayer aluminum tetra-(4-carboxyphenyl) porphyrin
+montmorillonite nanosheets
+n-dodecane
+nano-ZnO
+orthosilicate
+oxidant
+p-TTES
+p-tolyltriethoxysilane
+piperazine (PIP)
+poly (sulfone)
+poly alcohol) (PVA)
+poly alcohol)-aminopropyl triethoxysilane (PVA-APES)
+poly alcohol)-blended-NaY zeolite (PVA-b-NaY)
+poly ﬂuoride)
+poly ﬂuoride) (PVDF)
+poly(N-vinylimidazole) (PVI)
+polyacrylic acid (PAA)
+polyacrylonitrile (PAN)
+polydimethylsiloxane (PDMS)
+polyester (PET)
+polyether amine (PEA)
+polyether-block-amide (Pebax)
+polyethersulfone
+polyethersulfone (PES)
+polyethylene glycol (PEG)
+polyethylene glycol (PEG-200)
+polyethyleneimine
+polyethyleneimine (PEI)
+polysulfone
+polysulfone (PSf)
+polyvinyl alcohol (PVA)
+polyvinylidene ﬂuoride (PVDF)
+polyvinylpyrrolidone (PVP)
+porous polyacrylonitrile (PAN)
+rGO
+reduced graphene oxide
+reduced graphene oxide (rGO)
+silica (SiO2)
+silicalite-1
+silicone
+sodium alginate (SA)
+sodium titanate nanofibers
+stainless steel mesh (SSL)
+styrene) cross-linked PVA
+taurine
+terephthaloyl chloride (TPC)
+tetrabutylammonium chloride/imidazole
+tetraethy-lenetriamine (teta)
+tetraethylenepentamine (tepa)
+textiles
+toluene diisocynide
+tolylene-2,4-diisocyanate
+triethylphosphate (TEP)
+trimesoyl chloride
+trimesoyl chloride (TMC)
+trimethylsilyl cellulose (TMSC)
+vinyl-silicalite-1
+vinyltriethoxysilane (VTES)
+ysilyl)propyl] ethylenediamine (KH792)
+zeo-lite
+zeolite
+zeolite-A
+zeolitic imidazolate framework-L (ZIF-L)
