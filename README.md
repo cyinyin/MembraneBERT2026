@@ -50,7 +50,7 @@ The results will be saved in the . /data/result_json.
 4、Run write_excel.py script to write the data to Excel ;
 The results will be saved in the . /data/separation_membrane.xlsx.
 
-## Test model (See test.py for details):
+## Test model (See test_model.py for details):
  text = "The TFN membrane was prepared by blending 0.5 wt% graphene oxide into polyamide. 
 The membrane exhibited a water flux of 45 L/m2·h and a salt rejection of 98.2% at 25°C and 6 bar. 
 The feed solution contained 1000 ppm NaCl, pH 7.0. The separation component was NaCl/water." ，
