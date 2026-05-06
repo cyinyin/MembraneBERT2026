@@ -1,0 +1,40 @@
+[
+    {
+        "tokens": [
+            "The",
+            "nanocomposite",
+            "membrane",
+            "with",
+            "wt%",
+            "of",
+            "Cu2S",
+            "nanoparticles",
+            "exhibited",
+            "a",
+            "maximum",
+            "water",
+            "flux",
+            "of",
+            "248.25",
+            "Lm−2h−1"
+        ],
+        "labels": [
+            "O",
+            "B-membrane_name",
+            "O",
+            "O",
+            "B-fill_ratio",
+            "O",
+            "B-fill_material",
+            "I-fill_material",
+            "O",
+            "O",
+            "O",
+            "B-separation_component",
+            "O",
+            "O",
+            "B-flux",
+            "B-flux_unit"
+        ]
+    }
+]
