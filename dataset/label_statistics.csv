@@ -1,0 +1,20 @@
+﻿Label name,Description,Number of occurrences,Proportion of total (%)
+membrane_name,Unique identifier of the membrane sample,711,14.26
+membrane_material,Membrane composition,281,5.63
+fill_material,Filler material,107,2.15
+fill_ratio,Filler content (including units wt%/vol%),96,1.93
+separation_component,Separation component (NaCl; Mg2+),927,18.59
+separation_technology,Separation technology (MD/PV),91,1.82
+separation_efficiency,Separation efficiency,47,0.94
+separation_factor,Separation factor,228,4.57
+temperature,Temperature (including units; °C/K),178,3.57
+pressure,Pressure (including units; bar/psi/MPa),96,1.93
+permeance,Permeance,219,4.39
+permeance_unit,Permeance unit,203,4.07
+rejection,Rejection,405,8.12
+flux,Flux,474,9.50
+flux_unit,Flux unit,468,9.38
+ph,pH,29,0.58
+separation_system,Separation system (DMC/methanol),245,4.91
+concentration,Solution concentration,182,3.65
+TOTAL,,4987,100.00
