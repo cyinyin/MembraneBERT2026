@@ -40,14 +40,11 @@ root
 |   |-- read_excel_doi.py     // Reading DOI numbers from excel
 |   |-- test_model.py  // Testing the trained model
 |   |-- wordtojson.py  // Convert word documents into JSON format according to the paragraph
-|   |-- write_excel.py  // Write the model extraction results to Excel
 ```
 ## Usage：
 1、Place the PDF file to be processed in the data/pdf folder;
 2、Run the pdf_text.py script to extract the plain text content from the PDF;
 3、Run model_application.py script to process the extracted text;
-The results will be saved in the . /data/result_json.
-4、Run write_excel.py script to write the data to Excel ;
 The results will be saved in the . /data/separation_membrane.xlsx.
 
 ## Test model (See test_model.py for details):
@@ -58,24 +55,25 @@ Membrane separation information:
 Exports (See extracted_record.json for details)：
 {
   "metadata": {
-    "timestamp": "2026-05-05T18:29:49.074322",
+    "timestamp": "2026-12-01T15:38:00.701910",
     "model": "ILMembraneBERT",
     "source": "MembraneBERT"
   },
-  "original_text": "The TFN membrane was prepared by blending 0.5 wt% graphene oxide into polyamide. \nThe membrane exhibited a water flux of 45 L/m²·h and a salt rejection of 98.2% at 25°C and 6 bar. \nThe feed solution contained 1000 ppm NaCl, pH 7.0. The separation component was NaCl/water.",
+  "original_text": "The TFN membrane was prepared by blending 0.5 wt% graphene oxide into polyamide. \nThe membrane exhibited a water flux of 45 L/m2·h and a salt rejection of 98.2% at 25°C and 6 bar. \nThe feed solution contained 1000 ppm NaCl, pH 7.0. The separation component was NaCl/water.",
   "extracted_data": {
     "membrane_name": "TFN",
-    "fill_ratio": "5 wt%",
-    "membrane_material": "grapheneoxide polyamide",
-    "separation_component": "water nacl",
+    "fill_ratio": "0 . 5 wt%",
+    "fill_material": "grapheneoxide",
+    "membrane_material": "polyamide",
+    "separation_component": "water SAlt nacl",
     "flux": "45",
-    "flux_unit": "l / m2 · h",
-    "selectivity": "98 . 2 %",
+    "flux_unit": "l / m 2 · h",
+    "rejection": "98 . 2 %",
     "temperature": "25°c",
     "pressure": "6BAr",
     "concentration": "1000 ppm",
     "ph": "7 . 0",
-    "separation_system": "na cl / water"
+    "separation_system": "nacl / water"
   }
 }
-  ```
+```
