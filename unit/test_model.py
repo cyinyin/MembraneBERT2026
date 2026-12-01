@@ -48,7 +48,7 @@ def generate_full_record(text, structured_data, model_path):
     }
 
 
-model_path = "ILMembraneBERT"
+model_path = "MembraneBERT"
 tokenizer = AutoTokenizer.from_pretrained(model_path)
 model = AutoModelForTokenClassification.from_pretrained(model_path)
 ner_pipeline = pipeline("ner", model=model, tokenizer=tokenizer, aggregation_strategy="simple")
