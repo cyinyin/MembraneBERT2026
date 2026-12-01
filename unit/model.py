@@ -527,13 +527,8 @@ def augment_data(
         disturb_labels=(
         "B-membrane_name", "I-membrane_name", "B-fill_material", "I-fill_material", "B-membrane_material",
         "I-membrane_material"),
-        symbols=None,
         seed=42
 ):
-    if symbols is None:
-        symbols = ["-", "/", "@", "(", ")", "[", "]"]
-    random.seed(seed)
-
     aug_tokens, aug_labels = [], []
 
     from collections import Counter
@@ -568,7 +563,6 @@ def augment_data(
                     token_library=token_library,
                     disturb_labels=disturb_labels,
                     replace_labels=target_labels_to_augment,
-                    symbols=symbols,
                     augmentation_ratio=0.8
                 )
                 aug_tokens.append(new_tokens)
@@ -807,7 +801,7 @@ def train_model(tokenized_dataset, model, tokenizer, fold, class_weights):
 
     # Train model
     trainer.train()
-    trainer.save_model(f"./ILMembraneBERT/")
+    trainer.save_model(f"./MembraneBERT/")
     predictions, labels, metrics = trainer.predict(tokenized_dataset['test'])
     true_labels_list = []
     pred_labels_list = []
