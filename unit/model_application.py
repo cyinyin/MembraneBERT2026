@@ -885,14 +885,14 @@ if __name__ == "__main__":
 
     plain_text = Args().plain_text_path
 
-    result_dir = Args().result_json_path
+    data_dir = Args().data_path
 
     config = {
 
         "input_dir": plain_text,
 
         "output_excel": os.path.join(
-            result_dir,
+            data_dir,
             "Membrane_Extraction_Results.xlsx"
         ),
 
