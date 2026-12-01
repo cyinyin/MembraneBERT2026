@@ -1,0 +1,52 @@
+[
+    {
+        "tokens": [
+            "These",
+            "{[Cu(BTC–H2)2(H2O)2].3H2O}",
+            "nanobelts",
+            "membranes",
+            "demonstrated",
+            "96%",
+            "rejection",
+            "for",
+            "nm",
+            "nanoparticles",
+            "with",
+            "flux",
+            "of",
+            "4506",
+            "Lm-2h-1bar-1",
+            "and",
+            "were",
+            "stable",
+            "at",
+            "pH",
+            "3",
+            "."
+        ],
+        "labels": [
+            "O",
+            "B-membrane_name",
+            "I-membrane_name",
+            "O",
+            "O",
+            "B-rejection",
+            "O",
+            "O",
+            "B-separation_component",
+            "I-separation_component",
+            "O",
+            "O",
+            "O",
+            "B-permeance",
+            "B-permeance_unit",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "B-ph",
+            "O"
+        ]
+    }
+]
