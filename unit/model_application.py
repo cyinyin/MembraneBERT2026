@@ -20,7 +20,7 @@ from transformers import (
 # 1. Configuration
 # ============================================================
 
-MODEL_PATH = "ILMembraneBERT/"
+MODEL_PATH = "MembraneBERT/"
 
 MIN_SCORE = 0.3
 
