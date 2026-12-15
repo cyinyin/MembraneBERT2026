@@ -541,7 +541,7 @@ def replay_predictions(path):
     rows = []
     for item in data:
         rows.extend(process_paragraph(item["text"], lambda _: item["entities"], item["id"]))
-    save_results(rows, source.with_name("Membrane_Records.xlsx"))
+    save_results(rows, source.with_name("separation_membrane.xlsx"))
 
 
 if __name__ == "__main__" and RAW_NER_PATH:
@@ -551,7 +551,7 @@ elif __name__ == "__main__":
     args = Args()
     batch_process(
         input_dir=args.plain_text_path,
-        output_excel=Path(args.result_json_path) / "Membrane_Records.xlsx",
+        output_excel=Path(args.result_json_path) / "separation_membrane.xlsx",
         model_path=MODEL_PATH,
         min_score=MIN_SCORE,
     )
