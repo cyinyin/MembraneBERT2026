@@ -58,7 +58,6 @@ Exports (See extracted_record.json for details)：
   "metadata": {
     "timestamp": "2026-12-01T15:38:00.701910",
     "model": "ILMembraneBERT",
-    "source": "MembraneBERT"
   },
   "original_text": "The TFN membrane was prepared by blending 0.5 wt% graphene oxide into polyamide. \nThe membrane exhibited a water flux of 45 L/m2·h and a salt rejection of 98.2% at 25°C and 6 bar. \nThe feed solution contained 1000 ppm NaCl, pH 7.0. The separation component was NaCl/water.",
   "extracted_data": {
