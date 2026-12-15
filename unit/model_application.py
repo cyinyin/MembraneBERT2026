@@ -551,7 +551,7 @@ elif __name__ == "__main__":
     args = Args()
     batch_process(
         input_dir=args.plain_text_path,
-        output_excel=Path(args.result_json_path) / "separation_membrane.xlsx",
+        output_excel=Path(args.data_path) / "separation_membrane.xlsx",
         model_path=MODEL_PATH,
         min_score=MIN_SCORE,
     )
