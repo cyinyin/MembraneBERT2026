@@ -23,10 +23,6 @@ Python modules（version used in this work）
 ```bash
 root
 |-- data        
-|   |--membrane_fill_name.txt        // Filling material information
-|   |--membrane_name.txt        // Membrane name information
-|   |--membrane_material.txt        // Membrane material information
-|   |--artical_information.xlsx        // Artical information
 |-- dataset    
 |-- unit // model training
 |   |-- ILMembrane    // The model after training is completed
