@@ -41,7 +41,6 @@ def generate_full_record(text, structured_data, model_path):
         "metadata": {
             "timestamp": get_current_timestamp(),
             "model": os.path.basename(model_path),
-            "source": "MembraneBERT"
         },
         "original_text": text.strip(),
         "extracted_data": structured_data
